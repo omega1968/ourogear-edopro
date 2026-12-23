@@ -41,10 +41,27 @@ If you already maintain a custom `strings.conf`, merge this line into it instead
 !setname 0x1f99 Ourogear
 ```
 
+## Ourogear TCG v1.0 banlist
+
+The format uses Project Ignis's October 2026 TCG list (effective October 19, 2026) plus the 13 individual restrictions in `banlist/overrides.json`. The unmodified upstream snapshot is in `banlist/base-tcg-2026-10.txt`. The custom list is separate from the official TCG list, and has no shared limits.
+
+### One-time manual installation
+
+Download [Ourogear-TCG.lflist.conf](https://raw.githubusercontent.com/omega1968/ourogear-edopro/main/lflists/Ourogear-TCG.lflist.conf) (save as a .conf file) into your EDOPro installation's `lflists/` folder. Restart EDOPro and select **Ourogear TCG v1.0** in the deck editor or a locally hosted duel room. Choose a card pool that permits custom cards, and keep deck checks enabled. Both players should have the same card expansion and banlist. Do not expect public servers to support custom cards.
+
+### Automatic banlist updates (recommended)
+
+Close EDOPro and back up `config/configs.json`. If this Ourogear repository is already configured in its `repos` array, add or set its `"lflist_path": "lflists"`, `"should_update": true`, and `"should_read": true` fields; retain its existing data/script paths. Otherwise add the object in [banlist/edopro-repo-entry.json](banlist/edopro-repo-entry.json) as a new entry inside `repos`, preserving other entries and JSON commas. This entry intentionally reads only the banlist, not duplicate card scripts/database. Restart EDOPro and wait for repository synchronization. Select **Ourogear TCG v1.0**. Remove any manually installed duplicate of the same list so there is only one copy.
+
+Future committed banlist updates synchronize via EDOPro's repository updater. The card expansion ZIP still needs to be installed separately as described above. The TCG snapshot is intentionally pinned for reproducible playtesting; a future official TCG change requires reviewing/updating the snapshot and regenerating the list.
+
+The included 40-card pure Ourogear test deck has been adjusted to obey this banlist.
+
 ## Build / validation
 
 ```bash
 python tools/build_cdb.py
+python tools/build_banlist.py
 python tools/validate.py
 python tools/build_package.py
 ```

@@ -108,6 +108,9 @@ def main() -> None:
             if counts[(mode,cid)] > 3:
                 fail(f"test deck has more than 3 copies of {cid} in {mode}")
 
+    from build_banlist import check as check_banlist
+    check_banlist()
+
     print("Ourogear validation passed: 22 scripted cards + 1 Token; database and string references are consistent.")
 
 

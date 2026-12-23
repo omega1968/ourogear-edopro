@@ -1,0 +1,73 @@
+{
+  "format": "Ourogear TCG v1.0",
+  "base_source": "https://github.com/ProjectIgnis/LFLists/blob/master/0TCG.lflist.conf",
+  "base_blob_sha": "d80d0b363abf4f966c75e6d8902be60e710d6b86",
+  "base_effective": "2026-10-19",
+  "restrictions": [
+    {
+      "id": 990071015,
+      "limit": 1,
+      "name": "Ourogear Launch Harness"
+    },
+    {
+      "id": 40543231,
+      "limit": 1,
+      "name": "Mitsurugi no Mikoto, Aramasa"
+    },
+    {
+      "id": 45171524,
+      "limit": 1,
+      "name": "Mitsurugi Prayers"
+    },
+    {
+      "id": 28877382,
+      "limit": 1,
+      "name": "DoomZ V Five - Amalthe"
+    },
+    {
+      "id": 38007649,
+      "limit": 1,
+      "name": "DoomZ Change"
+    },
+    {
+      "id": 97556336,
+      "limit": 1,
+      "name": "Medius the Pure"
+    },
+    {
+      "id": 37279096,
+      "limit": 1,
+      "name": "Ars Magna \"Citrinitas\""
+    },
+    {
+      "id": 990071001,
+      "limit": 2,
+      "name": "Ourogear Windscale"
+    },
+    {
+      "id": 990071002,
+      "limit": 2,
+      "name": "Ourogear Coilwright"
+    },
+    {
+      "id": 990071016,
+      "limit": 2,
+      "name": "Ourogear Skyforge Nexus"
+    },
+    {
+      "id": 18176525,
+      "limit": 2,
+      "name": "Mitsurugi no Mikoto, Saji"
+    },
+    {
+      "id": 54265980,
+      "limit": 2,
+      "name": "DoomZ VII Seven - Elara"
+    },
+    {
+      "id": 84900597,
+      "limit": 2,
+      "name": "Lamia"
+    }
+  ]
+}

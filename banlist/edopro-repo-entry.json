@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/omega1968/ourogear-edopro",
+  "repo_name": "Ourogear TCG Banlist",
+  "repo_path": "./repositories/ourogear-banlist",
+  "lflist_path": "lflists",
+  "data_path": "lflists",
+  "script_path": "lflists",
+  "pics_path": "lflists",
+  "should_update": true,
+  "should_read": true
+}
