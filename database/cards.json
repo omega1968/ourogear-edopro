@@ -8,7 +8,7 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "If you control a WIND Machine monster or a Token: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 \"Ourogear\" monster from your Deck to your hand, except \"Ourogear Windscale\". You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Windscale\" once per turn.",
+    "desc": "If you control an \"Ourogear\" Xyz Monster or an \"Ourogear Token\": You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 \"Ourogear\" monster from your Deck to your hand, except \"Ourogear Windscale\". You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Windscale\" once per turn.",
     "strings": [
       "Special Summon this card from your hand",
       "Add 1 \"Ourogear\" monster from your Deck to your hand",
@@ -24,7 +24,7 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "If you control a WIND Machine monster or a Token: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 \"Ourogear\" Spell/Trap from your Deck to your hand. You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Coilwright\" once per turn.",
+    "desc": "If you control an \"Ourogear\" Xyz Monster or an \"Ourogear Token\": You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 \"Ourogear\" Spell/Trap from your Deck to your hand. You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Coilwright\" once per turn.",
     "strings": [
       "Special Summon this card from your hand",
       "Add 1 \"Ourogear\" Spell/Trap from your Deck to your hand",
@@ -40,7 +40,7 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "If you control a WIND Machine monster or a Token: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can draw 2 cards, then place 1 card from your hand on the bottom of the Deck. You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Driftseer\" once per turn.",
+    "desc": "If you control an \"Ourogear\" Xyz Monster or an \"Ourogear Token\": You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can draw 2 cards, then place 1 card from your hand on the bottom of the Deck. You can have your opponent randomly choose 1 card in your hand and reveal it; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each effect of \"Ourogear Driftseer\" once per turn.",
     "strings": [
       "Special Summon this card from your hand",
       "Draw 2 cards, then place 1 card from your hand on the bottom of the Deck",
@@ -56,11 +56,11 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "You can discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster on the field; negate its effects until the end of this turn. You can shuffle this card from your GY into the Deck; add 1 Level 4 \"Ourogear\" Reptile monster from your Deck to your hand, except \"Ourogear Ritefang\". You can only use each effect of \"Ourogear Ritefang\" once per turn.",
+    "desc": "You can discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster on the field; negate its effects until the end of this turn. You can shuffle this card from your GY into the Deck; add 1 Level 4 Reptile monster from your Deck to your hand, except \"Ourogear Ritefang\". You can only use each effect of \"Ourogear Ritefang\" once per turn.",
     "strings": [
-      "Discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck",
+      "Discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck",
       "Negate the effects of 1 face-up monster until the end of this turn",
-      "Shuffle this card into the Deck; add 1 Level 4 \"Ourogear\" Reptile monster"
+      "Shuffle this card into the Deck; add 1 Level 4 Reptile monster"
     ]
   },
   {
@@ -72,9 +72,9 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "You can discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster your opponent controls; change it to face-down Defense Position. You can shuffle this card from your GY into the Deck; add 1 \"Ourogear\" Spell/Trap from your Deck to your hand. You can only use each effect of \"Ourogear Riteveil\" once per turn.",
+    "desc": "You can discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster your opponent controls; change it to face-down Defense Position. You can shuffle this card from your GY into the Deck; add 1 \"Ourogear\" Spell/Trap from your Deck to your hand. You can only use each effect of \"Ourogear Riteveil\" once per turn.",
     "strings": [
-      "Discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck",
+      "Discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck",
       "Change 1 face-up opponent's monster to face-down Defense Position",
       "Shuffle this card into the Deck; add 1 \"Ourogear\" Spell/Trap"
     ]
@@ -88,9 +88,9 @@
     "level": 4,
     "race": 524288,
     "attribute": 8,
-    "desc": "You can discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster your opponent controls; until the end of this turn, it cannot attack or be used as material for a Fusion, Synchro, Xyz, or Link Summon. You can shuffle this card from your GY into the Deck; Special Summon 1 Level 4 Reptile monster from your hand or banishment. You can only use each effect of \"Ourogear Ritebind\" once per turn.",
+    "desc": "You can discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck by Tributing monsters you control whose total Levels equal or exceed its Level. Once per turn (Quick Effect): You can target 1 face-up monster your opponent controls; until the end of this turn, it cannot attack or be used as material for a Fusion, Synchro, Xyz, or Link Summon. You can shuffle this card from your GY into the Deck; Special Summon 1 Level 4 Reptile monster from your hand or banishment. You can only use each effect of \"Ourogear Ritebind\" once per turn.",
     "strings": [
-      "Discard this card; Ritual Summon 1 Reptile Ritual Monster from your Deck",
+      "Discard this card; Ritual Summon 1 \"Ourogear\" Ritual Monster from your Deck",
       "Prevent 1 face-up opponent's monster from attacking or being used as Summon material",
       "Shuffle this card into the Deck; Special Summon 1 Level 4 Reptile monster"
     ]

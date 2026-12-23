@@ -12,9 +12,10 @@ This checklist is for one deliberate EDOPro test pass after the automated checks
 
 For Windscale, Coilwright, and Driftseer:
 
-- [ ] The hand Special Summon is available while you control a face-up WIND Machine monster.
-- [ ] The hand Special Summon is also available while you control any Token.
-- [ ] The hand Special Summon is not available with neither condition.
+- [ ] The hand Special Summon is available while you control a face-up Ourogear Xyz Monster, including one Special Summoned by DoomZ.
+- [ ] The hand Special Summon is also available while you control an Ourogear Token.
+- [ ] A face-up non-Xyz Ourogear monster alone, a non-Ourogear WIND Machine Xyz, or an unrelated Token does not enable the hand Special Summon.
+- [ ] A face-down Ourogear Xyz Monster does not enable the hand Special Summon.
 - [ ] Each on-summon effect works on both Normal and Special Summon.
 - [ ] The random hand reveal is chosen by the opponent and creates exactly 1 Ourogear Token; choose Attack or Defense Position.
 - [ ] Each named effect respects its hard once-per-turn limit.
@@ -29,15 +30,15 @@ Specific effects:
 
 For Ritefang, Riteveil, and Ritebind:
 
-- [ ] Discarding the Ritual can Ritual Summon a Reptile Ritual Monster directly from the Deck.
+- [ ] Discarding the Ritual can Ritual Summon an Ourogear Ritual Monster directly from the Deck.
 - [ ] Only monsters you control on your field can be Tributed by this hand effect.
 - [ ] Total Levels may equal or exceed the summoned Ritual's Level.
 - [ ] Mitsurugi monsters Tributed this way receive their normal Tribute triggers.
-- [ ] A non-Ourogear Reptile Ritual can be summoned if otherwise legal.
+- [ ] A non-Ourogear Reptile Ritual Monster cannot be summoned by this hand effect.
 
 Specific field/GY effects:
 
-- [ ] Ritefang negates a face-up monster until the End Phase and its GY effect shuffles itself, then searches a Level 4 Ourogear Reptile other than Ritefang.
+- [ ] Ritefang negates a face-up monster until the End Phase and its GY effect shuffles itself, then searches any Level 4 Reptile monster other than Ritefang, including a legal non-Ourogear Reptile.
 - [ ] Riteveil flips a face-up opponent monster face-down and its GY effect shuffles itself, then searches an Ourogear Spell/Trap.
 - [ ] Ritebind prevents attacking and Fusion/Synchro/Xyz/Link material use for the turn and its GY effect shuffles itself, then Special Summons a Level 4 Reptile from hand or banishment.
 - [ ] GY effects are ignition effects and cannot be used during the opponent's turn.
@@ -195,7 +196,9 @@ EDOPro follows normal Yu-Gi-Oh! summon-negation timing. A Special Summon that oc
 ### Mitsurugi
 
 - [ ] Mitsurugi Ritual can Ritual Summon an Ourogear Reptile Ritual Monster when its own effect permits.
-- [ ] Ourogear Level 4 Ritual hand effects can Ritual Summon a Mitsurugi Reptile Ritual Monster from the Deck.
+- [ ] Ourogear Level 4 Ritual hand effects cannot directly Ritual Summon a Mitsurugi Ritual Monster from the Deck.
+- [ ] Ritefang's GY effect can search a Level 4 non-Ritual Mitsurugi monster (such as Saji or Aramasa), and Ritebind's GY effect can Special Summon it from the hand when legal.
+- [ ] The two GY effects activate separately, and either can be interrupted independently.
 - [ ] Mitsurugi monsters Tributed by the Ourogear Ritual effect receive their intended Tribute triggers.
 - [ ] The resulting Ourogear engine remains usable afterward.
 

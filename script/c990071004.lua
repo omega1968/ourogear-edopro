@@ -6,14 +6,14 @@ function s.fieldmatfilter(c,e,tp)
 end
 s.ritparams={
     lvtype=RITPROC_GREATER,
-    filter=aux.FilterBoolFunction(Card.IsRace,RACE_REPTILE),
+    filter=aux.FilterBoolFunction(Card.IsSetCard,Ourogear.SET),
     location=LOCATION_DECK,
     matfilter=s.fieldmatfilter
 }
 function s.initial_effect(c)
     c:EnableReviveLimit()
     Ourogear.RegisterRitualLeftFieldTracker(c)
-    -- Discard to Ritual Summon a Reptile Ritual Monster from the Deck using your field
+    -- Discard to Ritual Summon an Ourogear Ritual Monster from the Deck using your field
     local e1=Effect.CreateEffect(c)
     e1:SetDescription(aux.Stringid(id,0))
     e1:SetCategory(CATEGORY_RELEASE|CATEGORY_SPECIAL_SUMMON)
@@ -37,7 +37,7 @@ function s.initial_effect(c)
     e2:SetTarget(s.negtg)
     e2:SetOperation(s.negop)
     c:RegisterEffect(e2)
-    -- Shuffle this card into the Deck; search a Level 4 Ourogear Reptile
+    -- Shuffle this card into the Deck; search a Level 4 Reptile
     local e3=Effect.CreateEffect(c)
     e3:SetDescription(aux.Stringid(id,2))
     e3:SetCategory(CATEGORY_TOHAND|CATEGORY_SEARCH|CATEGORY_TODECK)
@@ -72,7 +72,7 @@ function s.gycost(e,tp,eg,ep,ev,re,r,rp,chk)
     Duel.SendtoDeck(c,nil,SEQ_DECKSHUFFLE,REASON_COST)
 end
 function s.thfilter(c)
-    return c:IsSetCard(Ourogear.SET) and c:IsRace(RACE_REPTILE) and c:IsLevel(4) and c:IsMonster() and not c:IsCode(id) and c:IsAbleToHand()
+    return c:IsRace(RACE_REPTILE) and c:IsLevel(4) and c:IsMonster() and not c:IsCode(id) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
     if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end

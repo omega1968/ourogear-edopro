@@ -39,7 +39,7 @@ s.listed_series={Ourogear.SET}
 s.listed_names={Ourogear.TOKEN}
 function s.spcon(e,tp)
     return Duel.IsExistingMatchingCard(function(c)
-        return (Ourogear.IsWindMachine(c) or c:IsType(TYPE_TOKEN)) and c:IsFaceup()
+        return c:IsFaceup() and (c:IsCode(Ourogear.TOKEN) or (c:IsType(TYPE_XYZ) and c:IsSetCard(Ourogear.SET)))
     end,tp,LOCATION_MZONE,0,1,nil)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)

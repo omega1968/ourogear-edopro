@@ -4,7 +4,7 @@ local s,id=GetID()
 function s.fieldmatfilter(c,e,tp)
     return c:IsLocation(LOCATION_MZONE) and c:IsControler(tp)
 end
-s.ritparams={lvtype=RITPROC_GREATER,filter=aux.FilterBoolFunction(Card.IsRace,RACE_REPTILE),location=LOCATION_DECK,matfilter=s.fieldmatfilter}
+s.ritparams={lvtype=RITPROC_GREATER,filter=aux.FilterBoolFunction(Card.IsSetCard,Ourogear.SET),location=LOCATION_DECK,matfilter=s.fieldmatfilter}
 function s.initial_effect(c)
     c:EnableReviveLimit()
     Ourogear.RegisterRitualLeftFieldTracker(c)
