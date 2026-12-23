@@ -13,10 +13,12 @@ function s.initial_effect(c)
     local e2=Effect.CreateEffect(c)
     e2:SetType(EFFECT_TYPE_FIELD); e2:SetCode(EFFECT_INDESTRUCTABLE_COUNT); e2:SetRange(LOCATION_FZONE)
     e2:SetTargetRange(LOCATION_ONFIELD,0); e2:SetTarget(s.indtg); e2:SetCountLimit(1); e2:SetValue(s.indval); c:RegisterEffect(e2)
-    -- Place up to 2 Ourogear Continuous Spells/Traps from GY face-up
+    -- During your End Phase, place up to 2 Ourogear Continuous Spells/Traps from GY face-up
     local e3=Effect.CreateEffect(c)
     e3:SetDescription(aux.Stringid(id,1)); e3:SetCategory(CATEGORY_LEAVE_GRAVE)
-    e3:SetType(EFFECT_TYPE_IGNITION); e3:SetProperty(EFFECT_FLAG_CARD_TARGET); e3:SetRange(LOCATION_FZONE); e3:SetCountLimit(1)
+    e3:SetType(EFFECT_TYPE_FIELD|EFFECT_TYPE_TRIGGER_O); e3:SetCode(EVENT_PHASE|PHASE_END)
+    e3:SetProperty(EFFECT_FLAG_CARD_TARGET); e3:SetRange(LOCATION_FZONE); e3:SetCountLimit(1)
+    e3:SetCondition(s.reccon)
     e3:SetTarget(s.rectg); e3:SetOperation(s.recop); c:RegisterEffect(e3)
 end
 s.listed_series={Ourogear.SET}
@@ -25,6 +27,7 @@ function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk) if chk==0 then return Duel.IsExisting
 function s.thop(e,tp) Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_ATOHAND); local g=Duel.SelectMatchingCard(tp,s.thfilter,tp,LOCATION_DECK,0,1,1,nil); if #g>0 then Duel.SendtoHand(g,nil,REASON_EFFECT); Duel.ConfirmCards(1-tp,g) end end
 function s.indtg(e,c) return c~=e:GetHandler() and c:IsSpellTrap() and c:IsSetCard(Ourogear.SET) end
 function s.indval(e,re,r,rp) return (r&REASON_EFFECT)~=0 and rp==1-e:GetHandlerPlayer() end
+function s.reccon(e,tp) return Duel.GetTurnPlayer()==tp end
 function s.recfilter(c) return Ourogear.IsOurogearContinuousST(c) end
 function s.rectg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
     if chkc then return chkc:IsControler(tp) and chkc:IsLocation(LOCATION_GRAVE) and s.recfilter(chkc) end

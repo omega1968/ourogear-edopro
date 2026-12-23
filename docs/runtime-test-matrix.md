@@ -147,7 +147,9 @@ EDOPro follows normal Yu-Gi-Oh! summon-negation timing. A Special Summon that oc
 
 - [ ] Searches an Ourogear card once per turn, excluding Skyforge Nexus copies.
 - [ ] Protects another Ourogear Spell/Trap from the first opponent destruction effect each turn; Skyforge Nexus does not protect itself.
-- [ ] Places 1 or 2 Ourogear Continuous Spells/Traps from GY face-up without treating that placement as activation.
+- [ ] During your End Phase, places 1 or 2 Ourogear Continuous Spells/Traps from GY face-up without treating that placement as activation.
+- [ ] The recovery effect is not available in your Main Phase or during your opponent's End Phase.
+- [ ] Grave Harvester and Suppression Grid sent from hand can be placed face-up by this effect.
 - [ ] Re-placing Skyforge after it leaves the field gives a fresh soft once-per-turn search/placement, matching the printed text.
 
 ### Rite Circuit
@@ -168,12 +170,24 @@ EDOPro follows normal Yu-Gi-Oh! summon-negation timing. A Special Summon that oc
 
 ### Material Loom
 
-- [ ] The first detach cost of each individual WIND Machine Xyz each turn gets its own opportunity to attach the top card first.
+- [ ] The first detach cost of each individual Ourogear Xyz each turn gets its own opportunity to attach the top card first.
+- [ ] A non-Ourogear WIND Machine Xyz (including DoomZ) cannot use the material replacement.
 - [ ] Choosing not to use Loom still consumes that Xyz monster's “first detach” opportunity for that turn, matching the wording.
 - [ ] If the Xyz is exactly one material short of paying the detach cost, the top-card attachment is used automatically so the cost can be paid.
 - [ ] The GY recovery effect targets exactly 3 differently named Ourogear cards at activation.
 - [ ] The opponent randomly chooses which surviving target goes to your hand.
 - [ ] The remaining surviving targets are shuffled into the Deck only after the chosen card is successfully added.
+
+### Shared hand effect — Grave Harvester and Suppression Grid
+
+- [ ] Each Trap can activate its hand ignition effect during your Main Phase while you control a face-up Ourogear Xyz Monster, including one summoned by DoomZ.
+- [ ] An unrelated Xyz Monster, an Ourogear Token, or a non-Xyz Ourogear monster alone is insufficient.
+- [ ] The Trap and exactly one other card from hand are sent to the GY together as activation cost; the second card may be any card that can be sent to the GY as cost.
+- [ ] The effect cannot be activated with only the Trap in hand, with no available Monster Zone, or when the cost cannot be sent to the GY.
+- [ ] Successful resolution summons exactly one Ourogear Token with the usual position choice and material restrictions.
+- [ ] If the effect is negated, both cards remain spent and no Token is created.
+- [ ] Each named Trap has a separate hard once-per-turn limit across copies; using one does not consume the other Trap's limit.
+- [ ] A Trap sent this way can be recovered face-up by Skyforge Nexus during your End Phase and retains its original field effects.
 
 ### Grave Harvester
 

@@ -10,7 +10,11 @@ function s.initial_effect(c)
     local e2=Effect.CreateEffect(c)
     e2:SetType(EFFECT_TYPE_FIELD); e2:SetProperty(EFFECT_FLAG_PLAYER_TARGET); e2:SetCode(EFFECT_CANNOT_ACTIVATE); e2:SetRange(LOCATION_SZONE); e2:SetTargetRange(0,1)
     e2:SetCondition(s.lockcon); e2:SetValue(s.aclimit); c:RegisterEffect(e2)
+    -- Send this Trap and another hand card to the GY to create a Token
+    Ourogear.RegisterTrapHandTokenEffect(c,id,0)
 end
+s.listed_series={Ourogear.SET}
+s.listed_names={Ourogear.TOKEN}
 function s.posfilter(c,tp)
     return c:IsSummonPlayer(1-tp) and c:IsControler(1-tp) and c:IsLocation(LOCATION_MZONE)
         and c:IsFaceup() and c:IsAttackPos() and not c:IsType(TYPE_LINK) and c:IsCanChangePosition()

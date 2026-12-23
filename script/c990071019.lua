@@ -3,7 +3,7 @@ if not Ourogear then Duel.LoadScript("ourogear.lua") end
 local s,id=GetID()
 function s.initial_effect(c)
     local e0=Effect.CreateEffect(c); e0:SetType(EFFECT_TYPE_ACTIVATE); e0:SetCode(EVENT_FREE_CHAIN); c:RegisterEffect(e0)
-    -- Before the first detach by each WIND Machine Xyz each turn, attach the top card of the Deck
+    -- Before the first detach by each Ourogear Xyz each turn, attach the top card of the Deck
     local e1=Effect.CreateEffect(c)
     e1:SetDescription(aux.Stringid(id,0)); e1:SetType(EFFECT_TYPE_FIELD|EFFECT_TYPE_CONTINUOUS); e1:SetCode(EFFECT_OVERLAY_REMOVE_REPLACE); e1:SetRange(LOCATION_SZONE)
     e1:SetCondition(s.repcon); e1:SetOperation(s.repop); c:RegisterEffect(e1)
@@ -20,7 +20,7 @@ s.listed_series={Ourogear.SET}
 s.listed_names={Ourogear.TOKEN}
 function s.repcon(e,tp,eg,ep,ev,re,r,rp)
     local rc=re:GetHandler()
-    return (r&REASON_COST)~=0 and ep==tp and rc:IsFaceup() and Ourogear.IsWindMachineXyz(rc)
+    return (r&REASON_COST)~=0 and ep==tp and rc:IsFaceup() and rc:IsType(TYPE_XYZ) and rc:IsSetCard(Ourogear.SET)
         and rc:GetFlagEffect(Ourogear.FLAG_LOOM_USED)==0 and Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>0 and rc:GetOverlayCount()>=ev-1
 end
 function s.repop(e,tp,eg,ep,ev,re,r,rp)

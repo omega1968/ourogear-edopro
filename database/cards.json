@@ -241,10 +241,10 @@
     "level": 0,
     "race": 0,
     "attribute": 0,
-    "desc": "Once per turn: You can add 1 \"Ourogear\" card from your Deck to your hand, except \"Ourogear Skyforge Nexus\". The first time each turn another \"Ourogear\" Spell/Trap you control would be destroyed by an opponent's card effect, it is not destroyed. Once per turn: You can target up to 2 \"Ourogear\" Continuous Spells/Traps in your GY; place them face-up in your Spell & Trap Zones.",
+    "desc": "Once per turn: You can add 1 \"Ourogear\" card from your Deck to your hand, except \"Ourogear Skyforge Nexus\". The first time each turn another \"Ourogear\" Spell/Trap you control would be destroyed by an opponent's card effect, it is not destroyed. Once per turn, during your End Phase: You can target up to 2 \"Ourogear\" Continuous Spells/Traps in your GY; place them face-up in your Spell & Trap Zones.",
     "strings": [
       "Add 1 \"Ourogear\" card from your Deck to your hand",
-      "Place up to 2 \"Ourogear\" Continuous Spells/Traps from your GY face-up"
+      "During your End Phase, place up to 2 \"Ourogear\" Continuous Spells/Traps from your GY face-up"
     ]
   },
   {
@@ -286,9 +286,9 @@
     "level": 0,
     "race": 0,
     "attribute": 0,
-    "desc": "The first time each WIND Machine Xyz Monster you control would detach material to activate its effect each turn, you can attach the top card of your Deck to that monster as material immediately before detaching. Once per turn: You can target 3 \"Ourogear\" cards with different names in your GY; your opponent randomly chooses 1 of them for you to add to your hand, then shuffle the remaining cards into the Deck. Once per turn: You can send this face-up card to the GY; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each activated effect of \"Ourogear Material Loom\" once per turn.",
+    "desc": "The first time each \"Ourogear\" Xyz Monster you control would detach material to activate its effect each turn, you can attach the top card of your Deck to that monster as material immediately before detaching. Once per turn: You can target 3 \"Ourogear\" cards with different names in your GY; your opponent randomly chooses 1 of them for you to add to your hand, then shuffle the remaining cards into the Deck. Once per turn: You can send this face-up card to the GY; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use each activated effect of \"Ourogear Material Loom\" once per turn.",
     "strings": [
-      "Attach the top card of your Deck before detaching material?",
+      "Attach the top card of your Deck to this \"Ourogear\" Xyz Monster before detaching material?",
       "Recover 1 of 3 differently named \"Ourogear\" cards from your GY at random",
       "Send this card to the GY; Special Summon an \"Ourogear Token\""
     ]
@@ -302,10 +302,11 @@
     "level": 0,
     "race": 0,
     "attribute": 0,
-    "desc": "Once per turn, if your opponent activates a card or effect in their GY: You can target 1 card in their GY; attach it to a WIND Machine Xyz Monster you control as material. Once per turn, if a card(s) leaves your opponent's GY because of their card or effect: You can target 1 other card in their GY; attach it to a WIND Machine Xyz Monster you control as material.",
+    "desc": "Once per turn, if your opponent activates a card or effect in their GY: You can target 1 card in their GY; attach it to a WIND Machine Xyz Monster you control as material. Once per turn, if a card(s) leaves your opponent's GY because of their card or effect: You can target 1 other card in their GY; attach it to a WIND Machine Xyz Monster you control as material.\nIf you control an \"Ourogear\" Xyz Monster: You can send this card and 1 other card from your hand to the GY; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use this effect of \"Ourogear Grave Harvester\" once per turn.",
     "strings": [
       "Attach 1 card from your opponent's GY to a WIND Machine Xyz Monster you control",
-      "After a card leaves your opponent's GY, attach another card from their GY as material"
+      "After a card leaves your opponent's GY, attach another card from their GY as material",
+      "Send this card and 1 other card from your hand to the GY; Special Summon 1 \"Ourogear Token\""
     ]
   },
   {
@@ -317,8 +318,10 @@
     "level": 0,
     "race": 0,
     "attribute": 0,
-    "desc": "If your opponent Special Summons a monster(s) in Attack Position: Change those monsters to Defense Position. Monsters changed to Defense Position by this effect cannot change their battle positions while this card remains face-up on the field. While your opponent controls 4 or more Defense Position monsters, they cannot activate the effects of Defense Position monsters.",
-    "strings": []
+    "desc": "If your opponent Special Summons a monster(s) in Attack Position: Change those monsters to Defense Position. Monsters changed to Defense Position by this effect cannot change their battle positions while this card remains face-up on the field. While your opponent controls 4 or more Defense Position monsters, they cannot activate the effects of Defense Position monsters.\nIf you control an \"Ourogear\" Xyz Monster: You can send this card and 1 other card from your hand to the GY; Special Summon 1 \"Ourogear Token\" (Machine/WIND/Level 4/ATK 0/DEF 0). You can only use this effect of \"Ourogear Suppression Grid\" once per turn.",
+    "strings": [
+      "Send this card and 1 other card from your hand to the GY; Special Summon 1 \"Ourogear Token\""
+    ]
   },
   {
     "id": 990071022,

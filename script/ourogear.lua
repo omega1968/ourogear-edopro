@@ -224,3 +224,40 @@ end
 function OG.IsOurogearST(c)
     return c:IsSpellTrap() and c:IsSetCard(OG.SET)
 end
+
+-- Shared hand ignition effect for Grave Harvester and Suppression Grid.
+-- The Trap and exactly one other hand card must both be sent as activation cost.
+function OG.RegisterTrapHandTokenEffect(c,id,stridx)
+    local e=Effect.CreateEffect(c)
+    e:SetDescription(aux.Stringid(id,stridx))
+    e:SetCategory(CATEGORY_SPECIAL_SUMMON|CATEGORY_TOGRAVE)
+    e:SetType(EFFECT_TYPE_IGNITION)
+    e:SetRange(LOCATION_HAND)
+    e:SetCountLimit(1,{id,stridx})
+    e:SetCondition(function(e,tp)
+        return Duel.IsExistingMatchingCard(function(mc)
+            return mc:IsFaceup() and mc:IsType(TYPE_XYZ) and mc:IsSetCard(OG.SET)
+        end,tp,LOCATION_MZONE,0,1,nil)
+    end)
+    e:SetCost(function(e,tp,eg,ep,ev,re,r,rp,chk)
+        local hc=e:GetHandler()
+        if chk==0 then
+            return hc:IsAbleToGraveAsCost() and Duel.IsExistingMatchingCard(Card.IsAbleToGraveAsCost,tp,LOCATION_HAND,0,1,hc)
+        end
+        Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_TOGRAVE)
+        local g=Duel.SelectMatchingCard(tp,Card.IsAbleToGraveAsCost,tp,LOCATION_HAND,0,1,1,hc)
+        g:AddCard(hc)
+        Duel.SendtoGrave(g,REASON_COST)
+    end)
+    e:SetTarget(function(e,tp,eg,ep,ev,re,r,rp,chk)
+        if chk==0 then
+            return Duel.GetLocationCount(tp,LOCATION_MZONE)>0
+                and Duel.IsPlayerCanSpecialSummonMonster(tp,OG.TOKEN,OG.SET,TYPE_TOKEN|TYPE_MONSTER|TYPE_NORMAL,0,0,4,RACE_MACHINE,ATTRIBUTE_WIND)
+        end
+        Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,tp,0)
+    end)
+    e:SetOperation(function(e,tp)
+        OG.CreateToken(tp,e:GetHandler())
+    end)
+    c:RegisterEffect(e)
+end

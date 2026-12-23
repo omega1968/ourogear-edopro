@@ -11,7 +11,11 @@ function s.initial_effect(c)
     local e2=Effect.CreateEffect(c)
     e2:SetDescription(aux.Stringid(id,1)); e2:SetType(EFFECT_TYPE_FIELD|EFFECT_TYPE_TRIGGER_O); e2:SetProperty(EFFECT_FLAG_DELAY|EFFECT_FLAG_CARD_TARGET)
     e2:SetCode(EVENT_LEAVE_GRAVE); e2:SetRange(LOCATION_SZONE); e2:SetCountLimit(1); e2:SetCondition(s.leavecon); e2:SetTarget(s.atttg); e2:SetOperation(s.attop); c:RegisterEffect(e2)
+    -- Send this Trap and another hand card to the GY to create a Token
+    Ourogear.RegisterTrapHandTokenEffect(c,id,2)
 end
+s.listed_series={Ourogear.SET}
+s.listed_names={Ourogear.TOKEN}
 function s.xyzfilter(c) return c:IsFaceup() and Ourogear.IsWindMachineXyz(c) end
 function s.chaincon(e,tp,eg,ep,ev,re,r,rp)
     local loc=Duel.GetChainInfo(ev,CHAININFO_TRIGGERING_LOCATION)
